@@ -1,5 +1,5 @@
 # Gold
-Gold values that are displayes:
+Gold values that are displayed:
 * LVL 1-40: 100+
 * LVL 41-80: 2000+
 * LVL 81+: 4000+
