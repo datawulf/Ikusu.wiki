@@ -8,7 +8,7 @@ Gold values that are displayed:
 ## Rejuvenation
 ## Health
 * ![](https://hydra-media.cursecdn.com/diablo.gamepedia.com/d/da/Minorhealing.gif) - Minor Healing Potion - shown below lvl 15
-* ![](https://hydra-media.cursecdn.com/diablo.gamepedia.com/d/da/Lighthealing.gif) - Light Healing Potion - shown below lvl 18
+* ![](https://hydra-media.cursecdn.com/diablo.gamepedia.com/d/dc/Lighthealing.gif) - Light Healing Potion - shown below lvl 18
 
 ## Mana
 ## Others
