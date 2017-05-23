@@ -10,6 +10,7 @@ Gold values that are displayed:
 ## Mana
 ## Others
 following items will never be displayed:
+
 Thawing, Antidote, Stamina, Choking, Exploding, Fulminating, Oil, Rancid, Strangling
 
 # Utility
